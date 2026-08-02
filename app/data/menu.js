@@ -78,7 +78,7 @@ export const categories = [
         id: "mie-ayam",
         name: "Mie Ayam",
         desc: "Mie ayam gurih dengan potongan ayam kecap, sawi, daun bawang, bawang goreng",
-        price: 15000,
+        price: 10000,
         image: "/menu/mie-ayam.png",
       },
     ],
